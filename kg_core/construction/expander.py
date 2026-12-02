@@ -29,6 +29,7 @@ def expand_context(
     seed_entities: Set[str],
     non_motif_predicates: Set[str],
     llm_predicates: Optional[Set[str]],
+    inf_predicates: Set[str],
     num_hops: int,
     direction: str,
 ) -> pd.DataFrame:
@@ -46,6 +47,10 @@ def expand_context(
     llm_predicates : set[str] or None
         If provided, restricts BFS to oracle-selected predicates (C3).
         Pass None to disable oracle filtering.
+    inf_predicates : set[str]
+        The target relations themselves.  Their edges are always traversable
+        (Eq. 7 of the paper: the traversal graph is G_r = (V, R_r, T_Rr)),
+        independently of whether the oracle list contains them.
     num_hops : int
         BFS depth.  1 → single-hop (no seed growth between iterations).
     direction : str
@@ -63,7 +68,9 @@ def expand_context(
         f"oracle={'on' if llm_predicates is not None else 'off'}"
     )
 
-    context_graph = _build_context_graph(train, non_motif_predicates, llm_predicates)
+    context_graph = _build_context_graph(
+        train, non_motif_predicates, llm_predicates, inf_predicates
+    )
     print(f"  Filtered graph  : {len(context_graph):,} triples")
 
     current_seeds = set(seed_entities)
@@ -98,11 +105,19 @@ def _build_context_graph(
     train: pd.DataFrame,
     non_motif_predicates: Set[str],
     llm_predicates: Optional[Set[str]],
+    inf_predicates: Set[str],
 ) -> pd.DataFrame:
-    """Apply C2 and C3 filters to produce the BFS search space."""
+    """Apply C2 and C3 filters to produce the BFS search space.
+
+    Allowed predicates = (non-motif predicates, optionally restricted to the
+    oracle selection) UNION the target relations themselves — the traversal
+    graph of Eq. 7 always contains T_Rr, independent of the oracle output.
+    """
     mask = ~train["p"].isin(non_motif_predicates)
     if llm_predicates is not None:
         mask &= train["p"].isin(llm_predicates)
+    if inf_predicates:
+        mask |= train["p"].isin(inf_predicates)
     return train[mask]
 
 

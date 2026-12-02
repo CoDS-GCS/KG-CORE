@@ -1,32 +1,40 @@
-# configs/default.yaml — KG-CORE default hyperparameters
+# configs/default.yaml — KG-CORE fallback hyperparameters
 #
-# These values match the CLI defaults in kg_core/args.py.
-# Override individual fields here for batch runs; use --flag overrides
-# for quick one-off experiments.
+# This file (if present) is loaded by kg_core/args.py and supplies FALLBACK
+# values for flags not given on the command line; explicit CLI flags always
+# take precedence.  Keys must match the argparse destinations in
+# kg_core/args.py; unknown or null keys are ignored.
+#
+# These defaults match the fixed configuration of the paper (Section 6.1):
+# delta_lit = delta_num = 0.9, beta = alpha = 0.5, m = 4, gamma = 128,
+# H = 1, D = out.
 
 # ── Graph traversal ──────────────────────────────────────────────────────────
 multi_hop: true
 hops: 1
-direction: both             # outgoing | incoming | both
+direction: out              # outgoing | incoming | both (paper default: out)
 
 # ── Oracle & sampling ────────────────────────────────────────────────────────
-use_LLM: false
+use_LLM: false              # static predicate file via --path_llm_preds
 use_sampling: true
 filter_mode: full           # full | literal_only | numeric_only | literal_and_numeric | llm_only
 
 # ── Sampling hyperparameters ─────────────────────────────────────────────────
 beta: 0.5                   # tail-distribution smoothing (0=uniform, 1=proportional)
 degree_alpha: 0.5           # inverse-degree weighting strength
-min_per_label: 4            # minimum examples per tail-entity class
-max_label_ratio: 100        # soft upper cap multiplier on per-label sample counts
+min_per_label: 4            # minimum examples per tail-entity class (paper: m)
+max_label_ratio: 128        # soft upper cap multiplier on per-label counts (paper: gamma)
+
+# ── Reproducibility ──────────────────────────────────────────────────────────
+seed: 42                    # stratified-sampler random seed
 
 # ── Literal detection thresholds ─────────────────────────────────────────────
 literal_threshold: 0.9      # uniqueness ratio above which a predicate is deemed literal
 numeric_threshold: 0.9      # numeric prevalence above which a predicate is flagged
 
-# ── I/O paths (override per dataset) ─────────────────────────────────────────
-path_train: /shared_mnt/ULTRA/grail_s/yago3/versions/train_FG_YAGO3.txt
-path_test: /shared_mnt/ULTRA/grail_s/yago3/versions/test_playsFor.txt
-path_llm_preds: /shared_mnt/ULTRA/grail_s/yago3/versions/llm_preds_playsFor.txt
-train_replace_keyword: FG
+# ── I/O paths (override per dataset; null falls back to the CLI defaults) ────
+path_train: null
+path_test: null
+path_llm_preds: null
+train_replace_keyword: FG   # must occur in path_train; used to derive the output filename
 custom_output_postfix: null

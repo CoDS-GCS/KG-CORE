@@ -1,0 +1,63 @@
+# FLOCK (entity / tail prediction) inference configuration bundled with
+# KG-CORE (kgfms/flock/).
+#
+# All paths are relative to the KGFM's directory (kgfms/flock/), so FLOCK
+# inference runs entirely inside it:
+#   * checkpoint : checkpoints/flock_entity.pth  (bundled pretrained KGFM)
+#   * root       : kg-datasets/              (staged by flock_inference.py
+#                                             from the KG-CORE subgraph)
+#   * output_dir : output/                    (FLOCK logs & predictions)
+#
+# flock_inference.py renders this template with absolute paths before use.
+#
+# Source: src_entity/config/zeroshot_inductive/n16_ensemble16.yaml (the
+# zero-shot tail-prediction configuration used for the KG-CORE evaluation).
+
+output_dir: output
+
+dataset:
+  class: {{ dataset }}
+  root: kg-datasets/
+  version: {{ version }}
+
+model:
+  class: Flock
+  verbose: False
+  test_samples: 16
+  # random walk
+  walk_num: 128 #16
+  walk_len: 128
+  record_neighbors: False
+  # refinements
+  refinements: 6 # 6
+  attention_scatter: True
+  attention_scatter_n_heads: 4 # 4
+  additive_refinement: True # True
+  embed_only_first_refinement: False # False
+  embedding_tying_across_refinements: False
+  parameter_tying_across_refinements: False
+  # sequence network
+  net: gru
+  hidden_dim: 64
+  n_layers: 1
+  dtype: float32
+
+task:
+  name: InductiveInference
+  num_negative: 256
+  strict_negative: yes
+  adversarial_temperature: 1
+  metric: [mrr, hits@10]
+
+optimizer:
+  class: AdamW
+  lr: 5.0e-4
+
+train:
+  gpus: {{ gpus }}
+  batch_size: 8 #32
+  num_epoch: {{ epochs }}
+  log_interval: 100
+  batch_per_epoch: {{ bpe }}
+
+checkpoint: {{ "checkpoints/flock_entity.pth" }}

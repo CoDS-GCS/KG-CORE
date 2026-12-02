@@ -1,0 +1,3 @@
+cd graph-walker/
+/shared_mnt/AnacondaInstallation/envs/ULTRA/bin/python -m pip install .
+^^^ Instead of "ULTRA", use your conda env name. 

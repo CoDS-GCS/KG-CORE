@@ -4,3 +4,17 @@
 # Ignore Python cache files
 __pycache__/
 *.pyc
+
+# Ignore secrets (LLM API keys)
+.env
+
+# Ignore runtime artifacts of bundled KGFM inference (kgfms/<kgfm>/)
+kg-datasets/
+output/
+
+# Ignore large KG-CORE data only: Full-KG inputs and generated subgraphs
+# (fetch Full KGs via download_data.py — Hugging Face). Test queries and
+# LLM-oracle predicate files are small and ARE committed.
+datasets/.hf_cache/
+datasets/**/train_FG*
+datasets/**/train_train_*

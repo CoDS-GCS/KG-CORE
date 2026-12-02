@@ -1,0 +1,14 @@
+http://www.biokg.com/DDI
+http://www.biokg.com/drug-property/SUBSTITUENT
+http://www.biokg.com/drug-property/PRODUCT
+http://www.biokg.com/drug-property/ALTERNATIVE_PARENT
+http://www.biokg.com/DRUG_DISEASE_ASSOCIATION
+http://www.biokg.com/CATEGORY
+http://www.biokg.com/DPI
+http://www.biokg.com/DRUG_ATC_CODE
+http://www.biokg.com/drug-property/NAME
+http://www.biokg.com/DRUG_TARGET
+http://www.biokg.com/drug-property/SUPERCLASS
+http://www.biokg.com/drug-property/CLASS
+http://www.biokg.com/drug-property/SUBCLASS
+http://www.biokg.com/DRUG_ENZYME

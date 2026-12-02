@@ -1,0 +1,12 @@
+# KG-CORE dependencies.
+# The construction pipeline needs only:
+pandas>=1.5
+tqdm>=4.60
+PyYAML>=6.0          # configs/default.yaml fallback loading
+
+# .env file support (optional — a built-in parser is used when absent):
+# python-dotenv>=1.0
+
+# Live LLM oracle (optional — the default pipeline uses a static predicate
+# file and does not call any LLM; Gemini uses an OpenAI-compatible endpoint):
+# openai>=1.0

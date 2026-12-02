@@ -2,14 +2,43 @@
 args.py — CLI argument parsing for KG-CORE.
 
 All pipeline hyperparameters and path configurations are defined here.
-Default values are kept in sync with configs/default.yaml — prefer the
-YAML for batch runs, and these flags for quick overrides.
+If present, configs/default.yaml is loaded first and supplies fallback
+values for every flag not given on the command line; explicit CLI flags
+always take precedence over both the YAML and the built-in defaults.
 """
 
 import argparse
+import sys
+from pathlib import Path
 
 
-def parse_args() -> argparse.Namespace:
+def _yaml_fallback_defaults() -> dict:
+    """
+    Load configs/default.yaml (relative to this package) as fallback defaults.
+
+    Returns {} when the file or the 'yaml' package is missing.  Keys that do
+    not correspond to a parser destination are ignored, and null values are
+    skipped so they fall through to the built-in CLI defaults.
+    """
+    yaml_path = Path(__file__).resolve().parent.parent / "configs" / "default.yaml"
+    if not yaml_path.is_file():
+        return {}
+    try:
+        import yaml
+    except ImportError:
+        return {}
+    try:
+        values = yaml.safe_load(yaml_path.read_text()) or {}
+    except Exception as exc:
+        print(f"[config] Ignoring configs/default.yaml (parse error: {exc})",
+              file=sys.stderr)
+        return {}
+    if not isinstance(values, dict):
+        return {}
+    return {k: v for k, v in values.items() if v is not None}
+
+
+def parse_args(argv=None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="KG-CORE: Direction-aware, LLM-guided subgraph sampler for GFM tail prediction.",
         formatter_class=argparse.RawTextHelpFormatter,
@@ -26,8 +55,32 @@ def parse_args() -> argparse.Namespace:
         "--direction",
         type=str,
         choices=["both", "incoming", "outgoing"],
-        default="both",
-        help="Edge traversal direction during context expansion."
+        default="out",
+        help="Edge traversal direction during context expansion. "
+             "'out' matches the tail-prediction orientation (paper default)."
+    )
+
+    # ── Reproducibility ──────────────────────────────────────────────────────
+    parser.add_argument(
+        "--seed", type=int, default=42,
+        help="Random seed for the stratified sampler."
+    )
+
+    # ── Live LLM oracle ──────────────────────────────────────────────────────
+    parser.add_argument(
+        "--kg_name", type=str, default=None,
+        help="Knowledge-graph name used in the oracle prompt (e.g. 'YAGO3'). "
+             "Derived from --path_train when omitted."
+    )
+    parser.add_argument(
+        "--provider", type=str, choices=["gemini", "openai"], default="gemini",
+        help="Live-oracle LLM provider.  Keys are read from the .env file "
+             "(GEMINI_API_KEY for gemini, OPENAI_API_KEY for openai)."
+    )
+    parser.add_argument(
+        "--show_prompt", action="store_true",
+        help="Print the filled oracle prompt template (Supplementary Sec. A) "
+             "for every target relation and exit — no LLM is called."
     )
 
     # ── Oracle & sampling toggles ────────────────────────────────────────────
@@ -35,6 +88,14 @@ def parse_args() -> argparse.Namespace:
         "--use_LLM",
         action="store_true",
         help="Restrict context expansion to LLM-selected predicates."
+    )
+    parser.add_argument(
+        "--oracle_cache_dir", type=str, default=None,
+        help=(
+            "Directory for caching live-oracle output, one JSON file per "
+            "target relation (R4: one LLM call per relation, cached). "
+            "Only used by the live oracle; no cache is written when unset."
+        )
     )
     parser.add_argument(
         "--use_sampling",
@@ -79,8 +140,8 @@ def parse_args() -> argparse.Namespace:
         help="Minimum examples sampled per tail-entity class."
     )
     parser.add_argument(
-        "--max_label_ratio", type=float, default=100,
-        help="Soft upper cap multiplier on per-label sample counts."
+        "--max_label_ratio", type=float, default=128,
+        help="Soft upper cap multiplier on per-label sample counts (paper: gamma)."
     )
 
     # ── Literal detection thresholds ─────────────────────────────────────────
@@ -115,7 +176,27 @@ def parse_args() -> argparse.Namespace:
         help="Optional tag appended to the output filename."
     )
 
-    return parser.parse_args()
+    # ── Apply configs/default.yaml as fallback defaults ─────────────────────
+    # Only keys matching a parser destination are applied, so stale YAML keys
+    # cannot silently introduce new options.  CLI flags (parsed next) always
+    # take precedence over these values.
+    fallbacks = _yaml_fallback_defaults()
+    valid_dests = {a.dest for a in parser._actions}
+    parser.set_defaults(**{k: v for k, v in fallbacks.items() if k in valid_dests})
+
+    args = parser.parse_args(argv)
+
+    # ── Validation ───────────────────────────────────────────────────────────
+    if args.hops < 1:
+        parser.error("--hops must be >= 1 (use --no_multi_hop for a flat graph).")
+    if args.train_replace_keyword not in args.path_train:
+        parser.error(
+            f"--train_replace_keyword '{args.train_replace_keyword}' does not "
+            f"occur in --path_train '{args.path_train}'. The keyword is required "
+            "to derive the output filename."
+        )
+
+    return args
 
 
 def build_output_path(args: argparse.Namespace) -> str:

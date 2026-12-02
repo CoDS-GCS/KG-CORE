@@ -1,0 +1,11 @@
+https://makg.org/property/recommends
+http://purl.org/spar/cito/cites
+http://purl.org/dc/terms/creator
+http://purl.org/spar/fabio/hasDiscipline
+http://prismstandard.org/namespaces/basic/2.0/keyword
+http://purl.org/dc/terms/title
+https://makg.org/property/citationCount
+http://prismstandard.org/namespaces/basic/2.0/publicationDate
+http://purl.org/dc/terms/publisher
+http://dbpedia.org/ontology/publisher
+https://makg.org/property/appearsInJournal

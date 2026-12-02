@@ -34,6 +34,7 @@ def stratified_sample(
     degree_alpha: float,
     min_per_label: int,
     max_label_ratio: float,
+    seed: int = 42,
 ) -> tuple[pd.DataFrame, Set[str]]:
     """
     Perform β-smoothed, degree-aware sampling for all inference predicates.
@@ -45,7 +46,7 @@ def stratified_sample(
     seed_entities : set[str]
         Entities in sampled_df — used as BFS seeds in the context expander.
     """
-    print("[ C4 · Stratified Sampler ] Sampling representative examples...")
+    print(f"[ C4 · Stratified Sampler ] Sampling representative examples (seed={seed})...")
 
     sampled_rows = []
     seed_entities: Set[str] = set()
@@ -87,7 +88,7 @@ def stratified_sample(
                 1.0 / ((profile.degree[group["s"]].values + 1) ** degree_alpha)
                 if degree_alpha > 0 else None
             )
-            sampled_rows.append(group.sample(n=n, weights=weights, random_state=42))
+            sampled_rows.append(group.sample(n=n, weights=weights, random_state=seed))
 
     if sampled_rows:
         sampled_df = pd.concat(sampled_rows).drop_duplicates()

@@ -1,0 +1,1886 @@
+https://makg.org/entity/2000798102	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1894383828	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2490078658	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2047068163	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2031457230	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2010479737	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2134173229	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2063350779	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2069978716	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1980158039	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2232875561	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1973970273	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1502257941	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1810862092	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1493784058	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1994605063	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2338076583	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2473583215	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2099427041	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2508945599	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2913828060	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2512266989	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1519815927	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2558350809	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2053681993	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2020986261	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2083254445	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2044875443	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1999243576	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2018679923	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2398712810	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1991170772	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2040752461	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2084718888	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2337428693	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2067081821	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2037848748	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2038060428	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2006858652	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2079962670	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2071772389	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2179901910	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2336880861	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2090913517	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1867723546	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/401268345	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2346894102	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2046274552	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1984693680	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1993304243	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2559622112	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2474106165	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2075504650	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2054955526	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1615414300	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1661496922	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2341884745	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2899973027	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2048773844	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2016936524	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2034123997	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2223213936	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1987942602	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2039648017	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2807104928	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2205803118	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1990317475	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2072358934	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2340233915	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1997557049	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2026445920	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2463488720	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2091754884	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2899198682	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1980233025	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1964727426	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1974664639	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2078020468	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2002048899	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2019163834	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2038366815	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2057495391	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1991499450	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1964577765	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2145746174	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1488356873	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2071926589	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1966456856	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2279626619	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2288589711	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2094818060	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2528238583	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2265136850	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2295709051	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2513814121	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2557941198	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2015067680	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2280310621	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2135951131	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2034943987	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1963963424	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1992788664	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2083130600	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1906685141	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2135328364	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2503578196	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1970784251	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2103083623	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2237991025	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1568563799	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1988497589	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1973894309	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2342668223	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2288749452	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2074310074	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2286649057	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1992957818	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1978686014	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1579670030	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1886768220	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2510980280	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2283549609	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2049596049	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2026890631	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2044459501	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2002189061	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2318862678	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1530282279	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2008521197	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1979453876	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/2074593417	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1817108101	http://purl.org/dc/terms/publisher	AIP Publishing
+https://makg.org/entity/1782095819	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2605393810	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2799258033	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2570300733	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2944355033	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2735527331	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2309317873	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1842105168	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2745412525	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2619661727	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2785605043	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2480711015	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2092704762	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2047939819	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2607362587	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2785091167	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2793442328	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2177861983	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2806367212	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2793123623	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2761253345	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2801596405	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2604979590	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2784943909	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2765927542	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2341543413	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2899224837	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2587358947	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1899887009	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2032691489	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2057488448	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2174189796	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2780036372	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2064228440	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2178110456	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2788099045	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2900735452	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2766328484	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2563154533	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2762511070	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2521816167	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2748899945	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2278157497	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2586377383	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2011053809	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2528190881	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2163050628	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2938848929	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2917853006	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1920082333	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2560228904	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2785311296	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1998655266	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2396614257	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1495921635	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2804153480	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2793873488	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2057124924	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1982524903	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2734847488	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2285712829	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2731488467	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2766967676	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2561849957	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2555360438	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2586420886	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2611026367	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2800432396	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/177104481	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2412136818	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2554075510	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2616598686	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1993464583	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2594907457	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2588843735	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2554386905	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2788817950	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2483081885	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2750767374	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2548195036	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2972075492	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2254850296	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2606242216	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2886892460	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2593709762	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2587218744	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2799026862	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2950648677	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/1954527774	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2238551119	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2608411183	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2792121034	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2157877712	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2964211116	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2938777198	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2611307823	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2754770072	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2940365843	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2797189540	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2588412684	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2803875026	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2621524440	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2258428637	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2901147753	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2481676273	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2064948243	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2005623820	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2344163253	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2601834207	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2780440989	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2806627101	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2785061770	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2810327760	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2766591070	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2583254248	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2345577235	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2785688166	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2608304711	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2587410859	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2596292615	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2155963282	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2744455006	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2563256184	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2560613505	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2622476030	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2906723139	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2733163590	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2888636165	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2610358939	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2908712992	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2745394331	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2900529355	http://purl.org/dc/terms/publisher	AIP Publishing LLC
+https://makg.org/entity/2037384292	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2025235322	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2085912638	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2106064504	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2018675636	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2020366834	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2031132929	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2060822881	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1999781514	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1990285726	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2042831448	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2075096470	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2040385270	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2011227863	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1971423160	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2091307568	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2029415102	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1979782715	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1978999200	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2044717699	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2039261932	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1984055739	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2089464065	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2963199712	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1994052052	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/1966893055	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2063215935	http://purl.org/dc/terms/publisher	Acoustical Society of America
+https://makg.org/entity/2419175238	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2047185404	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2057666228	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2135713435	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2559838203	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2010489201	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2302962474	http://purl.org/dc/terms/publisher	American Association for the Advancement of Science
+https://makg.org/entity/2005697500	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/2089573650	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/1923055195	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/1986611160	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/2018457357	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/2039517135	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/1996589462	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/2056875204	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/1972070838	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/1964157281	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/2071568647	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/1972723558	http://purl.org/dc/terms/publisher	American Association of Physicists in Medicine
+https://makg.org/entity/2074076150	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/2031031563	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/1977628212	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/2054396083	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/2000053104	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/2056285888	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/2022045553	http://purl.org/dc/terms/publisher	American Association of Physics Teachers
+https://makg.org/entity/2056963286	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2476982267	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2895522925	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2784264951	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2288765059	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2795968033	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2569924417	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2202894114	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2738758925	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2012883677	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2114324655	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2738830297	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2948304375	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2584143995	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2972528195	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2908370575	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2981702364	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2968206067	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2572195087	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2912177183	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2774870618	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2587329180	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2604751632	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2749302997	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2510826114	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2974264860	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2570038817	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2587507410	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2921080121	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2743607720	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2553027364	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2781871611	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2145562952	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2963055566	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2891918471	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2807446393	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2917649174	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2481359658	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2973982048	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/1868769978	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2890854651	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/2765113442	http://purl.org/dc/terms/publisher	American Astronomical Society
+https://makg.org/entity/1976772458	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2273810173	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2115301973	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/1997806763	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2169122059	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/1988149780	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2139628660	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2082643745	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2024304404	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2032732569	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2129129815	http://purl.org/dc/terms/publisher	American Institute of Aeronautics and Astronautics
+https://makg.org/entity/2963676014	http://purl.org/dc/terms/publisher	American Institute of Physics Publising LLC
+https://makg.org/entity/2037125356	http://purl.org/dc/terms/publisher	American Institute of Physics Publising LLC
+https://makg.org/entity/2032096609	http://purl.org/dc/terms/publisher	American Institute of Physics Publising LLC
+https://makg.org/entity/2013587013	http://purl.org/dc/terms/publisher	American Institute of Physics Publising LLC
+https://makg.org/entity/1989716373	http://purl.org/dc/terms/publisher	American Institute of Physics Publising LLC
+https://makg.org/entity/2315424209	http://purl.org/dc/terms/publisher	American Institute of Physics Publising LLC
+https://makg.org/entity/2011125329	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2963498571	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2114067960	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2143292568	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/1990054191	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2022336629	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/1968777683	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2119261901	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2005092043	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2572079327	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2120966656	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/1992782468	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2742972291	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2044988205	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2766294923	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/1964895039	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2207407850	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2170249896	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2127016675	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2088173606	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2150033566	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2069929179	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2075862367	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2519472049	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2104086983	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2092521395	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/2514777385	http://purl.org/dc/terms/publisher	American Meteorological Society
+https://makg.org/entity/1659269308	http://purl.org/dc/terms/publisher	American Nuclear Society
+https://makg.org/entity/2892004860	http://purl.org/dc/terms/publisher	American Nuclear Society
+https://makg.org/entity/138180127	http://purl.org/dc/terms/publisher	American Nuclear Society
+https://makg.org/entity/1758121503	http://purl.org/dc/terms/publisher	American Nuclear Society
+https://makg.org/entity/561842012	http://purl.org/dc/terms/publisher	American Nuclear Society
+https://makg.org/entity/2598849107	http://purl.org/dc/terms/publisher	American Nuclear Society
+https://makg.org/entity/2055380272	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2099522924	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1990758175	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2081440243	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/3011795800	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1851965209	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2293090851	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2053127674	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2747687468	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2041333213	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2142419613	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1995139316	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2597214198	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1580052004	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2044648626	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2004407270	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2888027246	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2623434715	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2036716581	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2055696240	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2927752450	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2060244257	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2605388727	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2086743999	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2795504459	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2793162018	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2018352950	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1988048625	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2794487437	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2336189430	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2426927427	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2909281140	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2037626646	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2403995786	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2087484245	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1989563849	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2070356562	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2620948163	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2013950601	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2801305581	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1963488292	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1976254573	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2220689939	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2949873069	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2080475651	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2057978288	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2036541212	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2041146566	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2093777324	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2020667895	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2807130615	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2151562661	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2081385279	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2064354983	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2047603386	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2013535172	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2886773219	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1633139446	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2027651165	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2417195010	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2126610660	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1980919254	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2004596286	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2077566752	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2783340785	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2963952528	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2063798119	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2036246726	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2752533970	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/131455479	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2093228799	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2012837995	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1995504100	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2007884282	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2009547467	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2031913045	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1999741276	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1997192599	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2607591411	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2425951389	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2892773338	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1965125386	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2331885903	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2082327696	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1970380512	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2057884509	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2040008381	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2058894424	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2032492287	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2137715404	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2578593980	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2008870472	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2741493098	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2097309726	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2071157144	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1558957381	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2811290715	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2084129698	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2085107803	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2015790247	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2791678216	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2901544513	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2963863016	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2971501892	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2207786891	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/1839882431	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2271542716	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2059796019	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2341699597	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2017957141	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2998426806	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2073145557	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2155044841	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2061106522	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2106785322	http://purl.org/dc/terms/publisher	American Physical Society
+https://makg.org/entity/2062843201	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2920865399	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2902317949	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2094204762	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1599714836	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2904772766	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2904938850	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2316286205	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2607252468	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2990137077	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2331970391	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2800367092	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2127608865	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2743587846	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2804077795	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2006167526	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1980490596	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2794755908	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1756622059	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2767163710	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2908862481	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2605840365	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2791967949	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2808000724	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2900464769	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2808392741	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2800489674	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2792434783	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2259091649	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2050390383	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2962710935	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2589306530	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2972661894	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1966658907	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2271299560	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2947855636	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2889785249	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2229177016	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2323327404	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2793123501	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2954408175	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2811393412	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2900913593	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2920313307	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1552164046	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2483893076	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2030799900	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2987810276	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2790098368	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2964293643	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1990030981	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2099842980	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2841353036	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2957530350	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2319675873	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2908129534	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2790688764	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2993989694	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2152806642	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2962875158	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2483527348	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2955171396	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2804937650	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2808884514	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2955110584	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1994548024	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2964318118	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2328146898	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2915235345	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2273739528	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2950214275	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2894137427	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2529420987	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2094597269	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2912470094	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2886423448	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2963902052	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2339048069	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2937383261	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2893989108	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2810282751	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2785477139	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2897068379	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2053324113	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2920981952	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2951145104	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1971147463	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2983376139	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2269743644	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2100440487	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2791218774	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2268579448	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2767267126	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1970541305	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2791232425	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2962799221	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2968948732	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2029636495	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2785928453	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2951934978	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2069359735	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2317626255	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2808939453	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2796484550	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2526604661	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2757939624	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1558883600	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2791263589	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2912042021	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2006436860	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2765714026	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1860149238	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2961489442	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2782456996	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2794874689	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2888164462	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1982362500	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2750564348	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2075153012	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2921005050	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2325013342	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2746197218	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2033653083	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2022920743	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2982102997	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2804752185	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2976803883	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2969610162	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2962894946	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1987304410	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2981419358	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2809103700	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2807464014	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1985932695	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2914902252	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2324160373	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2963732131	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2949775436	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2886830296	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2782213698	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2804212904	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2894366487	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2085671160	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2241043323	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2775868754	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2964289016	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2019571140	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2890185629	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2931713121	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2608819283	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2002623768	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1493357918	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2931700710	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2009510516	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1994002879	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2039617542	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2819350417	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1596659244	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2903889435	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2618723148	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2116527875	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2807696305	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2789984869	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2885264097	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2889324221	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2892103293	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1486290508	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2082361731	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2227708481	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2331654189	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2971173954	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2611018959	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2079914928	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2735557989	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2949930018	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2057756858	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2963778578	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2324816861	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2797120859	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2325781592	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2791126921	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2002144102	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2740539374	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2772986717	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2800842268	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2738509162	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2964746534	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2792177584	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2737555901	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2785618589	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2786500373	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2056789486	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2767686479	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2969949650	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2269266565	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2737903114	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2944116021	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2091187331	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2617868769	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2895148876	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2951013930	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2940643542	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2015450509	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2015753026	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2921856214	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2896533153	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2810805621	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2029385486	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2057386488	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2782702107	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2902373211	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2620582212	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2983981123	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2950135256	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2047374683	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/1999250040	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2884951242	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2897210650	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2987514565	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2786692491	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2039907818	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2970186195	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2011779158	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2895395419	http://purl.org/dc/terms/publisher	American Physical Society (APS)
+https://makg.org/entity/2063998196	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2020820030	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2081845304	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2133383192	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2145830664	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2074032843	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2093131566	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2144873161	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2767322791	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2028071080	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2340792797	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2067826695	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2063038594	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2609066952	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2893997903	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2136263453	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2124622839	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2074533622	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2005207013	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2044927024	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2071353632	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2470862690	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/1988946231	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2770900222	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2068212519	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/1972301974	http://purl.org/dc/terms/publisher	American Society of Mechanical Engineers
+https://makg.org/entity/2107776968	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2218401237	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2621201692	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2620405433	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2285905581	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2081802808	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2587973515	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2755999616	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/1978525551	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2563400814	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2112839667	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2095795810	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2905054796	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2142827637	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2158227883	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2021160843	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2177780108	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2315396188	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2908131044	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/823333168	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2963185684	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/1974104591	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2944643980	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2103714570	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2009893544	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2164190126	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/1981395558	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2101384185	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2010949127	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2133150537	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2167953796	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2513979743	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/1980822827	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2019259867	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/1988743838	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2322471948	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2100622347	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2163471181	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/1968223698	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2081849322	http://purl.org/dc/terms/publisher	Cambridge University Press
+https://makg.org/entity/2808197194	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2949348632	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2885297229	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2980152812	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2329274156	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2997089241	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2887173141	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2803266334	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2964018368	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2783126158	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2801074974	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2772030830	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2072637697	http://purl.org/dc/terms/publisher	Cambridge University Press (CUP)
+https://makg.org/entity/2144798096	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2090366793	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2104066357	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2145894714	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/1976287509	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2770322347	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2342125189	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2132961588	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/1973748072	http://purl.org/dc/terms/publisher	Copernicus GmbH
+https://makg.org/entity/2005319355	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2184335359	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/51616268	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2022839923	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2895652833	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2118145220	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2040072273	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2157751011	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2060839876	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2168702060	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2127539709	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2127115761	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2085693866	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2164966172	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2504900059	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2101830627	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2268052782	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2793387999	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2466392211	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2527832177	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2041923309	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2066251933	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2136604742	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2798690784	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2179869881	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2604873847	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2148277760	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1560357036	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2046267684	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1977329263	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2896221505	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2952969629	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2160957864	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2548090733	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2572975583	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2134710691	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2134957367	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2046438604	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1897681245	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2091027255	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2000542837	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1973597852	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1998338121	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2626230259	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2057992064	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1976739123	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2794477743	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2300504398	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2611267840	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2140826062	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2949814935	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2098857644	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2790343322	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2172953452	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2493070074	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2591907399	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2122959275	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2050168314	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2032816401	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2964023826	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2256180678	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2266216433	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2049829367	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2621034822	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2976535978	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2598070354	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2143303095	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2066676212	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2127853161	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2011189829	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2082657142	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2769009944	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1774574796	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2035083167	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2121309417	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2164164063	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2200634234	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1991221349	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2799265818	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2517091248	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1859812364	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2275808713	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2478687771	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2105567529	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2738266937	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2170808767	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2465329154	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2964306867	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2340120289	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2043422324	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2234559435	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2310035700	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2062995838	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2773123050	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2238561673	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2928066095	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1584891356	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2555701918	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2104575639	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2046287282	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2779802368	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2070012341	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2033582045	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2022284917	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2127422333	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2118004753	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2158486485	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2151055233	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2541513112	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2152432968	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/1992793720	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2149652595	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2460960330	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2561953931	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2770314431	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2117603210	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2130578483	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2162899251	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2529582104	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2079545839	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2907046232	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2484038968	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2091814034	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2795996021	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2144157715	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2219998931	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2805796201	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2767068333	http://purl.org/dc/terms/publisher	EDP Sciences
+https://makg.org/entity/2085004570	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/1970681110	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2290449164	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2426901795	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2032788947	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2769864945	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2008652912	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2051832339	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2306573245	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/1996154921	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2780287120	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2011433369	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2463312671	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2049162408	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2088653604	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2283583274	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2024573876	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2148813984	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2884517164	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2768876099	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2050150550	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2077605217	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2058664846	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2883352094	http://purl.org/dc/terms/publisher	Elsevier Masson
+https://makg.org/entity/2795227069	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/2428337843	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/2599231968	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/2605874721	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/1979017768	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/1922104330	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/2076126986	http://purl.org/dc/terms/publisher	Hindawi
+https://makg.org/entity/2553309653	http://purl.org/dc/terms/publisher	IOP PUBLISHING LTD
+https://makg.org/entity/2966843155	http://purl.org/dc/terms/publisher	IOP PUBLISHING LTD
+https://makg.org/entity/2765190358	http://purl.org/dc/terms/publisher	IOP PUBLISHING LTD
+https://makg.org/entity/2144116455	http://purl.org/dc/terms/publisher	IOP PUBLISHING LTD
+https://makg.org/entity/2993300852	http://purl.org/dc/terms/publisher	IOP PUBLISHING LTD
+https://makg.org/entity/2795950814	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2593356655	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2007703207	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2082813011	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2176301515	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2955582065	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2592749912	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2147446818	http://purl.org/dc/terms/publisher	IOP Publishing Ltd.
+https://makg.org/entity/2783522249	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2553663392	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2951177243	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/1966718276	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2793246387	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2796554215	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2794617920	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2884190060	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2900152579	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2806391703	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2792139635	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2558130783	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2771544395	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2171482463	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2800509190	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2553459966	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2801948422	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2332814851	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2962440741	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2564576306	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2900111551	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2766860421	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/2897091606	http://purl.org/dc/terms/publisher	Institute of Electrical and Electronics Engineers (IEEE)
+https://makg.org/entity/1986085499	http://purl.org/dc/terms/publisher	International Union of Crystallography
+https://makg.org/entity/2167545851	http://purl.org/dc/terms/publisher	International Union of Crystallography
+https://makg.org/entity/2780587140	http://purl.org/dc/terms/publisher	International Union of Crystallography
+https://makg.org/entity/2074601849	http://purl.org/dc/terms/publisher	International Union of Crystallography
+https://makg.org/entity/2917714293	http://purl.org/dc/terms/publisher	International Union of Crystallography
+https://makg.org/entity/2742009481	http://purl.org/dc/terms/publisher	International Union of Crystallography
+https://makg.org/entity/1981951164	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2767400734	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2346243096	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2466734162	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2891635620	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2946547722	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2579321816	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2531205779	http://purl.org/dc/terms/publisher	Multidisciplinary Digital Publishing Institute
+https://makg.org/entity/2011416513	http://purl.org/dc/terms/publisher	NIH Public Access
+https://makg.org/entity/2109272014	http://purl.org/dc/terms/publisher	NIH Public Access
+https://makg.org/entity/2000305718	http://purl.org/dc/terms/publisher	NIH Public Access
+https://makg.org/entity/2065606939	http://purl.org/dc/terms/publisher	NIH Public Access
+https://makg.org/entity/1972145716	http://purl.org/dc/terms/publisher	NIH Public Access
+https://makg.org/entity/2774529259	http://purl.org/dc/terms/publisher	NRC Research Press
+https://makg.org/entity/1935036573	http://purl.org/dc/terms/publisher	NRC Research Press
+https://makg.org/entity/1990521074	http://purl.org/dc/terms/publisher	NRC Research Press
+https://makg.org/entity/2512115514	http://purl.org/dc/terms/publisher	NRC Research Press
+https://makg.org/entity/2803501144	http://purl.org/dc/terms/publisher	NRC Research Press
+https://makg.org/entity/2123675741	http://purl.org/dc/terms/publisher	National Academy of Sciences
+https://makg.org/entity/1982563397	http://purl.org/dc/terms/publisher	National Academy of Sciences
+https://makg.org/entity/1771702414	http://purl.org/dc/terms/publisher	National Academy of Sciences
+https://makg.org/entity/2156940959	http://purl.org/dc/terms/publisher	National Academy of Sciences
+https://makg.org/entity/2034406536	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/1994108726	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2522893942	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2312878724	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/1586136386	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2615485935	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2038200493	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/1990284773	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2183109806	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2071967078	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2010458487	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2091073489	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2049737808	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2067924579	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/1979618602	http://purl.org/dc/terms/publisher	Nature Research
+https://makg.org/entity/2754520817	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2026738403	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2168485178	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2021165916	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2565417923	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2042661051	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2008953727	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2333130481	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2009429630	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2012798909	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2064759546	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2950780962	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2908135397	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2029876857	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2012258488	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2301674842	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2785650653	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2055486381	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2908178696	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2032019694	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2937656395	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2911517760	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2054974884	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1988243446	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2277870624	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2892660569	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2149380652	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2048201062	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2006782336	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2170200389	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1748883184	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2028794452	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1984919561	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2343744814	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1995849258	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1990927334	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1965757632	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2472673064	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2965756454	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2080739851	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2037710658	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2127683976	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1621679356	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2516305675	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2148356422	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2200082611	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2142658231	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1982913401	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2085517025	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2004564266	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2160508030	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2460254370	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/62365963	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1975256422	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2078822208	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2030738475	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2560722961	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2586402977	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2599749138	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2028790301	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2053398055	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2915626560	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2973672589	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1969176041	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2083065340	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2409940554	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2132908612	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2064163152	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2516439313	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1965463030	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2008289801	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2130531324	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2102809163	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1768178186	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2017926607	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1988165713	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2030017541	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2015805822	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2527228306	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2169781114	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2766691961	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2558357260	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2069946254	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2765606742	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2061932668	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1984355974	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2461808864	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2969615027	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2024062295	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2887268841	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2210616848	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1860979123	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2107500265	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1034033137	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2016250229	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1976824239	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2911016788	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2963825229	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2162115203	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1977027902	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2724488343	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1969414862	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2083284214	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1981541858	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1975163970	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2940271452	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2009006163	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2073877453	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1976900359	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2131966839	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2903991650	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2083958901	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2146893410	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2015233792	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2168704552	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2057818705	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2580630618	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1981137225	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2080530430	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2754488848	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2053627892	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2075443919	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2006769817	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2905278181	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2049288699	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2735847279	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2896356477	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2397064217	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2007836304	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2063572093	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1966377772	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2046850354	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2046835628	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2287730843	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2034505370	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2908270614	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2034502303	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2088378528	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2063619293	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2602929243	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1973452015	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2047734351	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2015787527	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2054635096	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2467168304	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2013427992	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2062583614	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2119042711	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1994471904	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2047460330	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2023083186	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2005442023	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2488474273	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2168478933	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2522057016	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2004094561	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2017690019	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1970626936	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2590125428	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2059287836	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2216399142	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1965005556	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2008069379	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1809618294	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2441234261	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2922016331	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2059065141	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2097289864	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2306008773	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1971350355	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2051343398	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2011686222	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1978731034	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2018875069	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2784950081	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2053198511	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2083543152	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2914003656	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1760033811	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2195860428	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2036651283	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1979671903	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2053685732	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2582111714	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2599245911	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2035331199	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2761530959	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2052408684	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2080078864	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2031248504	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2134796529	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2079898310	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2601903112	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1990713126	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2603606976	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2545565264	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2071950364	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2406750561	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2515938693	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2893290721	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2050754574	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2346203168	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2028928186	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2266731662	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2337893313	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2904260457	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2025636814	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2003230534	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2097151562	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2202436169	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2908033812	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2030744819	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2019720163	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2048508366	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1969041684	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2093478052	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2050875281	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2741175262	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2099063559	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2091229008	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2020715577	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1965062059	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2015293839	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2074742923	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2896199098	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2107541189	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/988787035	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2298584664	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2157790420	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2036352518	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2626635329	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2153455758	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2039081340	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2372463837	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2073211757	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2005359163	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1975701084	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2944452158	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2976510223	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2280150406	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2734184320	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2095648060	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2944793188	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1966794891	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2067574602	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1999856723	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2113155417	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2901612796	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2029121698	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1976374368	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2748433007	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2083425068	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2137019899	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2140945478	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1985752873	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2041646334	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2149780311	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2017732562	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2913483648	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2105483408	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1981593013	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2115021961	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2912532177	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2300486227	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2909825781	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2010133687	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2565435306	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2038614727	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1971426432	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2034889118	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2007568173	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1814587438	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1989550003	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2232683968	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2229242808	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2901845491	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2560521583	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2107310587	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2222422792	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2420309729	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1993135226	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1997953472	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2018178418	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2156006875	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1965824050	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2014437660	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2894539405	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2954166952	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2065659546	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2057386510	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2339384351	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1963790728	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1970145190	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2757381644	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2345508173	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2738396986	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2128348023	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2490535664	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2124693925	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2046809809	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2913993216	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2046397351	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2131885434	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2740293541	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2016140876	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2585326441	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2158156143	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1965613319	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2092118503	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2060040293	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/791486292	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2087342454	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2058751482	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2014146254	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2050594417	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1888742503	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2060747983	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2075349020	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2048102469	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2015311784	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2125962235	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2086927982	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1970011463	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2614184459	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1428007991	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2029800384	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1994852066	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2279489852	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2034434655	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2087828046	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2596828268	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1974015884	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1972811926	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2016092860	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2979257739	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2046157359	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2754198952	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1977207260	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1988291886	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2155100150	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2511570556	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2165486936	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1988929932	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2073947462	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2029501501	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2766723615	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1995955871	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2016993844	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2579975651	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2025913581	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2586082062	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1979788885	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1997675537	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2964139435	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1969489956	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2058100474	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2117793939	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1975101753	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1783301034	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2940574389	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2088824179	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2298909916	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2163672985	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2026250527	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2139297035	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2292807670	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2225514684	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2029207473	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2766593718	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1997790903	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2103609971	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2081045836	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2060868270	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2507457646	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1950673257	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2094365209	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/1996999665	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2224302733	http://purl.org/dc/terms/publisher	Optical Society of America
+https://makg.org/entity/2889972193	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2957639030	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2806928629	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2985482843	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2805369333	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2898899929	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2982798015	http://purl.org/dc/terms/publisher	Oxford Academic
+https://makg.org/entity/2890987027	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2914158837	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2807575954	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2798624115	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2962906078	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2775385180	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2906890299	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2946864726	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2886864725	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2743070405	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2963466633	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2924952234	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2964898416	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2894882950	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2940030962	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2789203781	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2795044403	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2545846071	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2901695328	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2564961391	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2767032663	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2608183658	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2993533733	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2730953878	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2560080605	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2645063428	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2900400088	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2799064114	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2620582053	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2788752629	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2973381287	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2895177659	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2794098448	http://purl.org/dc/terms/publisher	Oxford University Press (OUP)
+https://makg.org/entity/2008633905	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2160645157	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2033518404	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2085020823	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2071747987	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2312404882	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/1985129160	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2328977370	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2059128081	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2319978954	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2327311558	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/1965020095	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2325978463	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2325808314	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2327825363	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2201483052	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2261357334	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/1989609182	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2060602997	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2170394275	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2321395405	http://purl.org/dc/terms/publisher	Phys Rev E Stat Nonlin Soft Matter Phys
+https://makg.org/entity/2109246727	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2003729290	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/1966687270	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2325051572	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2002486149	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2073715744	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2061726463	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2001571045	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2310625096	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2003836235	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2050882823	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2090317385	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2326548485	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2161464550	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2071491409	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2006453899	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2331492840	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/1867956514	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2324780371	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/1975364220	http://purl.org/dc/terms/publisher	Phys Rev Lett
+https://makg.org/entity/2952559594	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2466696162	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2773223603	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2465372115	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2212666011	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2790303572	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2287738120	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2027798268	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2793598412	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2291727994	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2166286072	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2591866026	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2345876460	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2915073626	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2759657268	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2738101976	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/1976289010	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2080588458	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2553615609	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2338022068	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2550920859	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2264082659	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2001617501	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2533842871	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2755237092	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2015882476	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/1939038657	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/1934187656	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/1991635784	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2026236340	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2326797252	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2588525520	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2890221487	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2342582138	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2550371128	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2360459256	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2592529869	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2051696628	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2391234932	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2312908025	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2777383372	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2181276117	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2184985377	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2550874490	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2074046284	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2552640316	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2203094719	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2756625318	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2736812066	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2019239663	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2792521033	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2132812383	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2039066629	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/1783765303	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/848567022	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/976534394	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2555462422	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2282409352	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2282278949	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2021882146	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2792602519	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2770977728	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2053974116	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2888007017	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2758551525	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2315442689	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/1865225580	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2357862251	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2491028705	http://purl.org/dc/terms/publisher	Pleiades Publishing
+https://makg.org/entity/2947303766	http://purl.org/dc/terms/publisher	Pleiades Publishing Ltd
+https://makg.org/entity/2900835234	http://purl.org/dc/terms/publisher	Pleiades Publishing Ltd
+https://makg.org/entity/2810671939	http://purl.org/dc/terms/publisher	Pleiades Publishing Ltd
+https://makg.org/entity/2906374862	http://purl.org/dc/terms/publisher	Pleiades Publishing Ltd
+https://makg.org/entity/2946469643	http://purl.org/dc/terms/publisher	Pleiades Publishing Ltd
+https://makg.org/entity/2194425420	http://purl.org/dc/terms/publisher	Public Library of Science
+https://makg.org/entity/2055921173	http://purl.org/dc/terms/publisher	Public Library of Science
+https://makg.org/entity/2036337648	http://purl.org/dc/terms/publisher	Public Library of Science
+https://makg.org/entity/1972082465	http://purl.org/dc/terms/publisher	Public Library of Science
+https://makg.org/entity/2047722687	http://purl.org/dc/terms/publisher	Public Library of Science
+https://makg.org/entity/1971579025	http://purl.org/dc/terms/publisher	Public Library of Science
+https://makg.org/entity/2162681965	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2118285259	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2109820582	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1977650848	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1980061908	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2069393224	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2020344241	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2051000278	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2029849360	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2091305652	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2102501058	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2057555798	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1989360824	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2074083282	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2089487967	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2010648075	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1968353151	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2027765989	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2047169432	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2045084722	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1984197084	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2091078150	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2149339963	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2035568215	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2090287959	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2090979442	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2070851067	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2015187709	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2053157399	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2028562032	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2162740072	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2077970663	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2134432948	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2473959948	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2004018394	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2061711530	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2963564833	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2080902085	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2106778317	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2083872112	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2041291048	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2001086109	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2113880003	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2162617243	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2105834056	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2050604712	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2031856300	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2007220356	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2150181924	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2025425370	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2086565274	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2027320675	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2076596024	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2038474809	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1993037490	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2001598294	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2053134281	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2096996706	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/1979813911	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2041805580	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2121419383	http://purl.org/dc/terms/publisher	SP MAIK Nauka/Interperiodica
+https://makg.org/entity/2398810248	http://purl.org/dc/terms/publisher	SP Science China Press
+https://makg.org/entity/2059705022	http://purl.org/dc/terms/publisher	SP Science China Press
+https://makg.org/entity/1973974815	http://purl.org/dc/terms/publisher	SP Science China Press
+https://makg.org/entity/2254038242	http://purl.org/dc/terms/publisher	SP Science China Press
+https://makg.org/entity/2128571204	http://purl.org/dc/terms/publisher	SP Science China Press
+https://makg.org/entity/2747283479	http://purl.org/dc/terms/publisher	Science China Press
+https://makg.org/entity/2773053698	http://purl.org/dc/terms/publisher	Science China Press
+https://makg.org/entity/1648897817	http://purl.org/dc/terms/publisher	Science China Press
+https://makg.org/entity/2257261059	http://purl.org/dc/terms/publisher	Science China Press
+https://makg.org/entity/2040750971	http://purl.org/dc/terms/publisher	Science China Press
+https://makg.org/entity/2014092138	http://purl.org/dc/terms/publisher	Scientific Research Publishing
+https://makg.org/entity/1971788661	http://purl.org/dc/terms/publisher	Scientific Research Publishing
+https://makg.org/entity/1566609376	http://purl.org/dc/terms/publisher	Scientific Research Publishing
+https://makg.org/entity/2003332657	http://purl.org/dc/terms/publisher	Scientific Research Publishing
+https://makg.org/entity/2342810183	http://purl.org/dc/terms/publisher	Scientific Research Publishing
+https://makg.org/entity/2460754224	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2763133732	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2543238196	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2149854861	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2170296994	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2537385763	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2236114921	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2159314049	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/2098154926	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/1750223397	http://purl.org/dc/terms/publisher	Springer
+https://makg.org/entity/1210509015	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/2258463159	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/1121373020	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/2356179128	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/2162841506	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/1990775425	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/2558109618	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/1197814160	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/1865219827	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/2529153098	http://purl.org/dc/terms/publisher	Springer India
+https://makg.org/entity/2265458542	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2963382358	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2034070590	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2131322404	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/1980470743	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2790144681	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2963023425	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2003259312	http://purl.org/dc/terms/publisher	Springer Vienna
+https://makg.org/entity/2030128541	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2793314043	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2035870535	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2036810176	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2056851413	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2081059434	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2335912106	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2204046355	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2259079766	http://purl.org/dc/terms/publisher	The Korean Physical Society
+https://makg.org/entity/2010563329	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2552845221	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2105965986	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2225667949	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2037569723	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2114533780	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2909274322	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/1997379518	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2461496724	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/1988491268	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2053721303	http://purl.org/dc/terms/publisher	The Optical Society
+https://makg.org/entity/2029829807	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2191737461	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2050656536	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2963681792	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2237279571	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2051986018	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/1582885687	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2048682926	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2079390152	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2053761068	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2963066621	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2239025886	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2016920050	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/1998053841	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/1994040944	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/1965942906	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2015405713	http://purl.org/dc/terms/publisher	The Physical Society of Japan
+https://makg.org/entity/2151997727	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2213574588	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2134273444	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2109057873	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2260780115	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2558099463	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/1972520103	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2917669019	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2129749425	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/1981629929	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2274766780	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2128341606	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2259640651	http://purl.org/dc/terms/publisher	The Royal Society
+https://makg.org/entity/2793858824	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2884941862	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2743456109	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/1937995298	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2770042659	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2017328302	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/288937976	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/239281913	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/865138710	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2041656167	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/348137386	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2091265613	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2337438135	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2810983886	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2275351678	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2000889282	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2085488286	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2064079238	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2789383424	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2789467577	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2968334027	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2904575291	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2292015990	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2341367896	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2027183619	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2327931777	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2743041174	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2896909754	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2196200550	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2894722115	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/1988639801	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/935155394	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/1965882055	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2768867147	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2607249393	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2065920120	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2466798733	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2053836971	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2180450589	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2884559169	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2031871949	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2007133032	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2085800701	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2793449399	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2067904305	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/2020858895	http://purl.org/dc/terms/publisher	Urban & Fischer
+https://makg.org/entity/1993233397	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2040831795	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1995867576	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2000378324	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2144574679	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2074334128	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1950355559	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2091922678	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2128069325	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2147742050	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2604120907	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2264050870	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2036784634	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2224207899	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2069424286	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2762195363	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2541876928	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2269065897	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2056979201	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1487962079	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2585616541	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2009436092	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1582456126	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2128935920	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2138689620	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2754728082	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2057100480	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1827205944	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2128094508	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2805403365	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2119964617	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2950782958	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2053921287	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2104918954	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2590946290	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2105196408	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2164095209	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2011590550	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1968890067	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2285230381	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2024153054	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2126529165	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2030750796	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1993280128	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2901738088	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2259701427	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1979508018	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2774743690	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2027284300	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2081574590	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1988090728	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2133537849	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2802948950	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2731085857	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2040592641	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2775203926	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2054498229	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2153390122	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2485984839	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2743647736	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/1518941527	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2962797979	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2077960550	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2007042164	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2210857260	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2616210988	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2061558844	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2077324059	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2176335584	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2072907880	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2955215631	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2912568272	http://purl.org/dc/terms/publisher	World Scientific Publishing Company
+https://makg.org/entity/2153387075	http://purl.org/dc/terms/publisher	World Scientific Publishing Company

@@ -58,20 +58,24 @@ def assemble(
     merged = pd.concat([sampled_df, context_df]).drop_duplicates()
     print(f"  After merge        : {len(merged):,} triples")
 
-    # 2. Leakage removal
+    # 2. Type normalisation — applied BEFORE leakage removal so the exact-match
+    #    comparison below cannot be evaded by whitespace or dtype variants.
+    for col in ["s", "p", "o"]:
+        merged[col] = merged[col].astype(str).str.strip()
+    merged = merged.replace(["", "nan", "None"], pd.NA).dropna()
+    test_norm = test_df.copy()
+    for col in ["s", "p", "o"]:
+        test_norm[col] = test_norm[col].astype(str).str.strip()
+
+    # 3. Leakage removal
     final_df = (
-        pd.merge(merged, test_df, how="left", indicator=True)
+        pd.merge(merged, test_norm, how="left", indicator=True)
         .query('_merge == "left_only"')
         .drop(columns="_merge")
     )
     leaked = len(merged) - len(final_df)
     if leaked:
         print(f"  Leakage removed    : {leaked} test triple(s) excluded")
-
-    # 3. Type normalisation
-    for col in ["s", "p", "o"]:
-        final_df[col] = final_df[col].astype(str).str.strip()
-    final_df = final_df.replace(["", "nan", "None"], pd.NA).dropna()
 
     # 4. Persist
     path_out = save_triples(final_df, path_train, replace_keyword, output_suffix)
